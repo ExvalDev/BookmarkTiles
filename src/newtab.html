@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neuer Tab</title>
+<link rel="icon" href="icons/icon16.png">
+<link rel="stylesheet" href="newtab.css">
+<script src="settings.js"></script>
+</head>
+<body>
+<main class="wrap" id="list"></main>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <form id="form" method="dialog" novalidate>
+    <h3 id="dlgTitle">Neuer Ordner</h3>
+    <label id="urlRow">URL<input name="url" type="text" inputmode="url" placeholder="https://" autocomplete="off"></label>
+    <label>Name<input name="title" type="text" autocomplete="off"></label>
+    <label><span id="parentLabel">Anlegen in</span><select name="parent"></select></label>
+    <p class="err" id="err" role="alert"></p>
+    <div class="actions">
+      <button type="button" class="btn ghost" id="cancel">Abbrechen</button>
+      <button type="submit" class="btn">Anlegen</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="set" aria-labelledby="setTitle">
+  <form id="setForm" method="dialog">
+    <h3 id="setTitle">Einstellungen</h3>
+    <fieldset>
+      <legend>Akzentfarbe</legend>
+      <div class="swatches" id="swatches"></div>
+    </fieldset>
+    <fieldset>
+      <legend>Erscheinungsbild</legend>
+      <div class="seg">
+        <label><input type="radio" name="theme" value="system"><span>System</span></label>
+        <label><input type="radio" name="theme" value="light"><span>Hell</span></label>
+        <label><input type="radio" name="theme" value="dark"><span>Dunkel</span></label>
+      </div>
+    </fieldset>
+    <p class="hint">Wird über dein Chrome-Konto auf allen Geräten synchronisiert.</p>
+    <div class="actions">
+      <button type="button" class="btn ghost" id="reset">Zurücksetzen</button>
+      <button type="submit" class="btn">Fertig</button>
+    </div>
+  </form>
+</dialog>
+
+<footer><div class="wrap"><span id="count"></span><span class="links"><button type="button" class="link" id="newFolder">Neuer Ordner</button><button type="button" class="link" id="manage">Lesezeichen verwalten</button><button type="button" class="link" id="openSettings">Einstellungen</button></span></div></footer>
+<script src="newtab.js"></script>
+</body>
+</html>
