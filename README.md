@@ -34,4 +34,5 @@ muss sie im Chrome Web Store liegen (Sichtbarkeit „Nicht gelistet“ oder „P
 3. Für Updates `version` in `src/manifest.json` erhöhen, neu bauen und hochladen.
 
 ## Entwicklung
+Version: `version` in `src/manifest.json` erhöhen, Eintrag in `CHANGELOG.md`, committen und `git tag vX.Y.Z` setzen.
 Dateien in `src/` ändern, dann in `chrome://extensions` bei der Extension auf ↻ klicken.

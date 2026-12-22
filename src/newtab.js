@@ -41,7 +41,7 @@ const render=async()=>{
         <button type="button" class="app add" data-add="bookmark" data-parent="${esc(s.id)}"><div class="ic">${plus}</div><div><b>Lesezeichen hinzufügen</b></div></button>
       </div></section>`;
   }).join('')+`<button type="button" class="newfolder" data-add="folder">${plus}Neuer Ordner</button>`;
-  $('count').textContent=`${total} Lesezeichen in ${secs.length} Ordnern`;
+  $('count').textContent=`${total} Lesezeichen in ${secs.length} ${secs.length===1?"Ordner":"Ordnern"}`;
 };
 
 // Dialog zum Anlegen von Ordnern und Lesezeichen
@@ -128,5 +128,6 @@ let t;const later=()=>{clearTimeout(t);t=setTimeout(render,150)};
 for(const ev of ['onCreated','onRemoved','onChanged','onMoved','onChildrenReordered','onImportEnded'])
   chrome.bookmarks[ev]?.addListener(later);
 
+$('ver').textContent='v'+chrome.runtime.getManifest().version;
 render();
 }

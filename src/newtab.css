@@ -12,7 +12,7 @@
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
 a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.wrap{max-width:2560px;margin:0 auto;padding-inline:clamp(16px,4vw,64px)}
 
 
 main{padding-block:clamp(16px,3vw,40px) clamp(56px,8vw,120px)}
